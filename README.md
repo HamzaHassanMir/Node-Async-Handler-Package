@@ -38,7 +38,7 @@ app.get(
 ## Installation
 
 ```
-npm install express-async-handler
+npm install node-async-error-handler
 ```
 
 ## Usage
