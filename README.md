@@ -50,7 +50,7 @@ const asyncHandler = require("express-async-handler");
 ## Example
 
 const express = require("express");
-const asyncHandler = require("express-async-handler");
+const asyncHandler = require("node-async-error-handler");
 
 const app = express();
 
